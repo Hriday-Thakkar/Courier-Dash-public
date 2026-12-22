@@ -1,0 +1,60 @@
+{
+    "image": {
+        "tile_A": "assets/images/tile_A.png",
+        "tile_B": "assets/images/tile_B.png",
+        "tile_C": "assets/images/tile_C.png",
+        "tile_D": "assets/images/tile_D.png",
+        "tile_E": "assets/images/tile_E.png",
+        "tile_F": "assets/images/tile_F.png",
+        "tile_G": "assets/images/tile_G.png",
+        "tile_H": "assets/images/tile_H.png",
+        "tile_I": "assets/images/tile_I.png",
+        "courtyard-far": "assets/images/courtyard-far.png",
+        "courtyard-near": "assets/images/courtyard-near.png",
+        "rooftops-far": "assets/images/rooftops-far.png",
+        "rooftops-near": "assets/images/rooftops-near.png",
+        "observatory-far": "assets/images/observatory-far.png",
+        "observatory-near": "assets/images/observatory-near.png",
+        "courier-left0": "assets/images/courier-left0.png",
+        "courier-left1": "assets/images/courier-left1.png",
+        "courier-left2": "assets/images/courier-left2.png",
+        "courier-left3": "assets/images/courier-left3.png",
+        "courier-right0": "assets/images/courier-right0.png",
+        "courier-right1": "assets/images/courier-right1.png",
+        "courier-right2": "assets/images/courier-right2.png",
+        "courier-right3": "assets/images/courier-right3.png",
+        "courier-dead0": "assets/images/courier-dead0.png",
+        "courier-dead1": "assets/images/courier-dead1.png",
+        "courier-dead2": "assets/images/courier-dead2.png",
+        "courier-dead3": "assets/images/courier-dead3.png",
+        "bot0": "assets/images/bot0.png",
+        "bot1": "assets/images/bot1.png",
+        "bot2": "assets/images/bot2.png",
+        "drone0": "assets/images/drone0.png",
+        "drone1": "assets/images/drone1.png",
+        "drone2": "assets/images/drone2.png",
+        "parcel0": "assets/images/parcel0.png",
+        "parcel1": "assets/images/parcel1.png",
+        "parcel2": "assets/images/parcel2.png",
+        "locker0": "assets/images/locker0.png",
+        "locker1": "assets/images/locker1.png",
+        "locker2": "assets/images/locker2.png",
+        "badge": "assets/images/badge.png"
+    },
+    "text": {
+        "map1": "assets/maps/map1.txt",
+        "map2": "assets/maps/map2.txt",
+        "map3": "assets/maps/map3.txt"
+    },
+    "sound": {
+        "music": "assets/sounds/nightshift-loop.wav",
+        "prize": "assets/sounds/scan.ogg",
+        "boop2": "assets/sounds/bot-down.ogg",
+        "hurt": "assets/sounds/life-lost.ogg",
+        "delivery": "assets/sounds/delivery.ogg",
+        "menu": "assets/sounds/menu.ogg"
+    },
+    "json": {
+        "resources": "assets/resources/resources.json"
+    }
+}

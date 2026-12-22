@@ -1,0 +1,13 @@
+# Nightshift route 3: observatory
+@parallax-layer observatory-far
+@parallax-layer observatory-near
+@music music
+                                                                                      
+                                                                                      
+                                                                                      
+                 oooo     2          oooo    2           oooo   2                     
+                 IIII                IIII                IIII                         
+        oooo      oooo      oooo      oooo      oooo      oooo      oooo      oooo    
+        IIII      IIII      IIII      IIII      IIII      IIII      IIII      IIII    
+  0  ooo   ooo  1    ooo   1   ooo    1  ooo     1 ooo      1ooo       1oo       oo*  
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB

@@ -1,0 +1,13 @@
+# Nightshift route 2: rooftops
+@parallax-layer rooftops-far
+@parallax-layer rooftops-near
+@music music
+                                                                            
+                                                                            
+                                                                            
+                 oooo     2          oooo    2           oooo   2           
+                 IIII                IIII                IIII               
+        oooo      oooo      oooo      oooo      oooo      oooo      oooo    
+        IIII      IIII      IIII      IIII      IIII      IIII      IIII    
+  0  ooo   ooo  1    ooo     1 ooo       o1o       ooo 1     ooo    1  oo*  
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB

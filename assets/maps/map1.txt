@@ -1,0 +1,13 @@
+# Nightshift route 1: courtyard
+@parallax-layer courtyard-far
+@parallax-layer courtyard-near
+@music music
+                                                                
+                                                                
+                                                                
+                 oooo                oooo                       
+                 IIII                IIII                       
+        oooo      oooo      oooo      oooo      oooo            
+        IIII      IIII      IIII      IIII      IIII            
+  0  ooo   ooo  1    ooo       oo1       ooo      1ooo       *  
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB

@@ -1,0 +1,116 @@
+{
+    "sprites": {
+        "player": {
+            "type": "Player",
+            "left": [
+                { "img": "courier-left0", "duration": 140 },
+                { "img": "courier-left1", "duration": 140 },
+                { "img": "courier-left2", "duration": 140 },
+                { "img": "courier-left3", "duration": 140 }
+            ],
+            "right": [
+                { "img": "courier-right0", "duration": 140 },
+                { "img": "courier-right1", "duration": 140 },
+                { "img": "courier-right2", "duration": 140 },
+                { "img": "courier-right3", "duration": 140 }
+            ],
+            "deadLeft": [
+                { "img": "courier-dead0", "duration": 140 },
+                { "img": "courier-dead1", "duration": 140 },
+                { "img": "courier-dead2", "duration": 140 },
+                { "img": "courier-dead3", "duration": 140 }
+            ],
+            "deadRight": [
+                { "img": "courier-dead0", "duration": 140 },
+                { "img": "courier-dead1", "duration": 140 },
+                { "img": "courier-dead2", "duration": 140 },
+                { "img": "courier-dead3", "duration": 140 }
+            ]
+        },
+        "fly": {
+            "type": "Fly",
+            "left": [
+                { "img": "drone0", "duration": 140 },
+                { "img": "drone1", "duration": 140 },
+                { "img": "drone2", "duration": 140 }
+            ],
+            "right": [
+                { "img": "drone0", "duration": 140 },
+                { "img": "drone1", "duration": 140 },
+                { "img": "drone2", "duration": 140 }
+            ],
+            "deadLeft": [
+                { "img": "drone0", "duration": 140 },
+                { "img": "drone1", "duration": 140 },
+                { "img": "drone2", "duration": 140 }
+            ],
+            "deadRight": [
+                { "img": "drone0", "duration": 140 },
+                { "img": "drone1", "duration": 140 },
+                { "img": "drone2", "duration": 140 }
+            ]
+        },
+        "heart": {
+            "type": "Heart",
+            "default": [
+                { "img": "locker0", "duration": 140 },
+                { "img": "locker1", "duration": 140 },
+                { "img": "locker2", "duration": 140 }
+            ]
+        },
+        "grub": {
+            "type": "Grub",
+            "left": [
+                { "img": "bot0", "duration": 140 },
+                { "img": "bot1", "duration": 140 },
+                { "img": "bot2", "duration": 140 }
+            ],
+            "right": [
+                { "img": "bot0", "duration": 140 },
+                { "img": "bot1", "duration": 140 },
+                { "img": "bot2", "duration": 140 }
+            ],
+            "deadLeft": [
+                { "img": "bot0", "duration": 140 },
+                { "img": "bot1", "duration": 140 },
+                { "img": "bot2", "duration": 140 }
+            ],
+            "deadRight": [
+                { "img": "bot0", "duration": 140 },
+                { "img": "bot1", "duration": 140 },
+                { "img": "bot2", "duration": 140 }
+            ]
+        },
+        "star": {
+            "type": "Star",
+            "default": [
+                { "img": "parcel0", "duration": 140 },
+                { "img": "parcel1", "duration": 140 },
+                { "img": "parcel2", "duration": 140 }
+            ]
+        }
+    },
+    "images": {
+        "A": "tile_A",
+        "B": "tile_B",
+        "C": "tile_C",
+        "D": "tile_D",
+        "E": "tile_E",
+        "F": "tile_F",
+        "G": "tile_G",
+        "H": "tile_H",
+        "I": "tile_I"
+    },
+    "sounds": {},
+    "maps": {
+        "TILE_SIZE": 64,
+        "mappings": {
+            "o": "star",
+            "*": "heart",
+            "1": "grub",
+            "2": "fly",
+            "0": "player"
+        },
+        "levels": ["map1", "map2", "map3"]
+    }
+}
